@@ -8,6 +8,8 @@ Repositório de estudos para analisar dados de partidas de tênis da ATP sobre o
 2. Qual dos três conquistou mais títulos no período? Quem tem mais títulos é também quem mais venceu partidas?
 3. Como os três se comparam em partidas, vitórias, aproveitamento e títulos?
 4. Em quais superfícies eles mais jogaram (top 3), e como cada um se saiu nelas?
+5. Quem foi melhor em partidas de 3 sets e de 5 sets
+6. Melhor temporada (ano com mais títulos e vitórias)
 
 ## Dados
 
