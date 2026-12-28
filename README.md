@@ -11,6 +11,14 @@ Repositório de estudos para analisar dados de partidas de tênis da ATP sobre o
 5. Quem foi melhor em partidas de 3 sets e de 5 sets
 6. Melhor temporada (ano com mais títulos e vitórias)
 
+## Checklist
+ 
+- [x] Definir o tema e as perguntas
+- [x] Preparar o ambiente
+- [x] Limpar os dados (`01_limpeza.ipynb`)
+- [ ] Criar os gráficos
+
+
 ## Dados
 
 - Arquivo: `atp_tennis.csv`
@@ -19,7 +27,7 @@ Repositório de estudos para analisar dados de partidas de tênis da ATP sobre o
 
 Na limpeza, ficam as partidas com pelo menos um dos três jogadores, e saem as colunas de odds, ranking, pontos e placar.
 
-## Estrutura do projeto
+## Estrutura do projeto (Atual)
 
 ```
 tennis-data-analysis/
@@ -27,10 +35,8 @@ tennis-data-analysis/
 │   ├── raw/            # CSV original
 │   └── processed/      # dados limpos
 ├── notebooks/
-│   ├── 01_exploracao.ipynb
-│   ├── 02_limpeza.ipynb
-│   └── 03_analise.ipynb
-├── images/             # gráficos
+│   └── 01_limpeza.ipynb
+│   
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -58,7 +64,7 @@ Não é preciso criar o `.venv`. Abra o notebook no Colab, envie o CSV e ajuste 
 
 ## Ferramentas
 
-Python, pandas, Matplotlib, Seaborn e Jupyter.
+Python, pandas, Jupyter.
 
 ## Conclusões
 
